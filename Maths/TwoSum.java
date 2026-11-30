@@ -1,0 +1,35 @@
+
+import java.util.*;
+
+public class TwoSum {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        ArrayList<Integer> list = new ArrayList<>();
+
+        System.out.print("Enter Size: ");
+        int n = sc.nextInt();
+
+        System.out.print("Enter elements: ");
+
+        for (int i = 0; i < n; i++) {
+            list.add(sc.nextInt());
+        }
+
+        System.out.print("Enter target element: ");
+        int target = sc.nextInt();
+
+        for (int i = 0; i < list.size(); i++) {
+            for (int j = i + 1; j < list.size(); j++) {
+
+                if (list.get(i) + list.get(j) == target) {
+                    System.out.println("[" + i + ", " + j + "]");
+                    return;
+                }
+            }
+        }
+
+        System.out.println("No pair found");
+    }
+}
